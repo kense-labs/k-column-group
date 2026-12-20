@@ -12,5 +12,8 @@ fn main() {
     let bad = column_group::aggregate(bad_k[..], vs[..], 1, 1);
     assert(!bad.ok && bad.rc == 1);
     assert(column_group::group_diagnostic(bad.rc) == "group key outside 0..7 or invalid length");
+    // edge coverage
+    let inv = column_group::aggregate(ks[..], vs[..], 3, -1);
+    assert(!inv.ok && inv.rc == 1);
     print("E2E OK");
 }
