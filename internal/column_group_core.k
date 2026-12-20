@@ -1,4 +1,4 @@
-namespace core;
+namespace column_group_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace column_group;
 
 import std;
-import .internal.core;
+import .internal.column_group_core;
 
 struct GroupReport {
     ok:            bool = false,
@@ -23,7 +23,7 @@ fn aggregate(keys: const i64[:], vals: const i64[:], valid_mask: i64, n: i64) ->
     var sums: i64[8]  = [0; 8];
     for i in 0..n {
         let g = keys[i];
-        if !core::valid_group(g) {
+        if !column_group_core::valid_group(g) {
             return GroupReport { ok: false, rc: 1, groups: 0, max_group_sum: 0 };
         }
         if (valid_mask & (1 << i)) != 0 {
