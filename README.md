@@ -1,6 +1,6 @@
 # k-column-group
 
-K0730 · 分组聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0730 · 分组聚合 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 列式分组聚合(GROUP BY)内核，按分组桶 0..7 累加非空值，计算活跃组数与最大组总和，拒绝越界组键。
 
@@ -11,7 +11,7 @@ K0730 · 分组聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import column_group;`：
 
 ```sh
-k add kense-labs/k-column-group --version "^0.1.0"
+k add kense-labs/k-column-group --version "^0.1.1"
 k lock
 k audit
 ```
